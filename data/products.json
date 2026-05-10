@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Midnight Reserve",
+    "price": 45.00,
+    "image": "images/product1.png",
+    "description": "A dark chocolate masterpiece."
+  },
+  {
+    "id": 2,
+    "name": "Golden Truffle",
+    "price": 65.00,
+    "image": "images/product2.png",
+    "description": "Luxurious truffles with a golden touch."
+  },
+  {
+    "id": 3,
+    "name": "Cacao Noir",
+    "price": 38.00,
+    "image": "images/product3.png",
+    "description": "Pure cacao indulgence."
+  }
+]

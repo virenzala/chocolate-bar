@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Velour Chocolatier - Handcrafted luxury chocolates made from ethically sourced single-origin cacao. Experience the art of pure indulgence.">
+    <title>Velour Chocolatier | Handcrafted Luxury Chocolate</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation (Minimal) -->
+    <header class="site-header">
+        <nav class="container">
+            <a href="#" class="logo">Velour</a>
+            <ul class="nav-links">
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#products">Collection</a></li>
+                <li><a href="#cta">Reserve</a></li>
+                <li>
+                    <!-- Theme toggle removed -->
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section-container">
+        <div class="hero-sticky-wrapper">
+            <canvas id="hero-canvas" width="1920" height="1080"></canvas>
+            <div class="container hero-content">
+                <h1 class="fade-in-up">Crafted for Those Who Savor</h1>
+                <p class="fade-in-up delay-1">Experience the pinnacle of artisan chocolate.</p>
+            </div>
+            <div class="scroll-indicator fade-in">
+                <span>Scroll</span>
+                <div class="line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Story Section -->
+    <section id="story" class="brand-story-section">
+        <div class="container grid-2-col">
+            <div class="story-content fade-in-left">
+                <h2>A Legacy of Taste</h2>
+                <p>Born from a passion for perfection, Velour Chocolatier begins with the world's finest single-origin
+                    cacao. We believe that true luxury lies in the details—the snap of tempered chocolate, the depth of
+                    flavor, and the story behind every bean.</p>
+                <p>Our micro-batches are hand-poured in our studio, honoring centuries-old traditions while embracing
+                    modern sophistication.</p>
+            </div>
+            <div class="story-image-wrapper fade-in-right">
+                <img src="images/story.png" alt="Artisan crafting chocolate" class="aspect-portrait">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features / Pillars Section -->
+    <section id="features" class="features-section alt-bg">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card fade-in-up">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        <path d="M12 8v4" />
+                        <path d="M12 16h.01" />
+                    </svg>
+                    <h3>Single-Origin Cacao</h3>
+                    <p class="lead-text" style="font-size: 1rem;">We source exclusively from sustainable, family-owned
+                        estates in Ecuador and Madagascar, where the terroir imparts distinct floral and nutty notes to
+                        every bean.</p>
+                </div>
+                <div class="feature-card fade-in-up delay-1">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                    </svg>
+                    <h3>Handcrafted Process</h3>
+                    <p class="lead-text" style="font-size: 1rem;">Each truffle is hand-rolled and every bar is
+                        small-batch tempered in our atelier. We honor the slow, deliberate art of chocolate making
+                        without shortcuts.</p>
+                </div>
+                <div class="feature-card fade-in-up delay-2">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+                    </svg>
+                    <h3>Pure Indulgence</h3>
+                    <p class="lead-text" style="font-size: 1rem;">Free from preservatives, artificial flavors, and palm
+                        oil. Just pure, unadulterated cocoa butter and deep, complex flavor profiles.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showcase Section -->
+    <section id="products" class="product-section">
+        <div class="container">
+            <h2 class="section-title fade-in">The Collection</h2>
+            <div class="product-grid" id="product-grid">
+                <!-- Products will be loaded dynamically -->
+                <p class="text-center" style="grid-column: 1/-1;">Loading collection...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="cta-section">
+        <div class="container cta-content text-center fade-in">
+            <h2>Experience Velour</h2>
+            <p>Join our exclusive list for limited releases and private tastings.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your email address" required aria-label="Email address">
+                <button type="submit" class="btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonial-section">
+        <div class="container">
+            <h2 class="section-title fade-in">Connoisseurs' Choice</h2>
+            <div class="testimonial-grid">
+                <blockquote class="testimonial-card fade-in-up">
+                    <span class="quote-icon">“</span>
+                    <p class="testimonial-text">"Velour completely redefined my understanding of dark chocolate. The
+                        Midnight Reserve is simply a masterpiece of flavor."</p>
+                    <cite class="testimonial-author">— Eleanor Vance, Food Critic</cite>
+                </blockquote>
+                <blockquote class="testimonial-card fade-in-up delay-1">
+                    <span class="quote-icon">“</span>
+                    <p class="testimonial-text">"The attention to detail in packaging and taste is unmatched. It feels
+                        like unwrapping a piece of jewelry."</p>
+                    <cite class="testimonial-author">— Julian Black, Chef</cite>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a href="#" class="logo footer-logo">Velour</a>
+            <nav class="footer-nav">
+                <a href="#story">Story</a>
+                <a href="#products">Shop</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="social-links">
+                <!-- Social placeholders -->
+                <span class="social-icon">IG</span>
+                <span class="social-icon">FB</span>
+            </div>
+            <p class="copyright">&copy; 2025 Velour Chocolatier. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
